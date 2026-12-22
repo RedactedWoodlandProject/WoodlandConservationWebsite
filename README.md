@@ -6,22 +6,33 @@ A full-stack web application for promoting woodland conservation, biodiversity a
 
 ## Team
 
-Built for CSCI 3428 (Software Engineering) at Saint Mary's University. Areas are taken from the author notes in the source files.
+Built for CSCI 3428 (Software Engineering) at Saint Mary's University by two teams. The original team started the project and passed it on to the current team, which continued its development.
+
+### Original Team
+
+Started the project and handed it over.
 
 | Member | Areas |
 |---|---|
-| Afif Mahmud | Interactive map library, site map page |
 | Alexander Colpitts | Weather widget, Ecosystem page |
 | Aaron Jayawardana | Gallery page |
-| Freddy Rideout | Navigation, Home, Ecosystem and Natural Burial pages |
-| Jaden Eisenhauer | About, Contact, Ecosystem, Gallery, Natural Burial, Fauna/Flora/Funga and shop pages, styling |
 | Mohammad Zaid Khan | Backend server, contact form, dark mode |
-| Olivia McNeill | Accessibility design across the entire site, Home page development |
 | Raish Raj Joshi | App structure, navigation, Home, About, Ecosystem and Natural Burial pages |
-| Samson Mate | Gallery and uploads, backend server, proximity audio, map details and compass, custom cursor |
 | Tania Terence | Navigation and footer, Home and About pages |
 | Thomas Lama | Natural Burial page |
-| Yilin Huang | Shop and Fauna/Flora/Funga pages |
+
+### Current Team
+
+Took over the project from the original team and continued it.
+
+| Member | Areas |
+|---|---|
+| Samson Mate | Gallery and uploads, backend server, proximity audio, map details and compass, custom cursor |
+| Olivia McNeill | Accessibility design across the entire site, Home page development |
+| Jaden Eisenhauer | About, Contact, Ecosystem, Gallery, Natural Burial, Fauna/Flora/Funga and shop pages, styling |
+| Freddy Rideout | Navigation, Home, Ecosystem and Natural Burial pages |
+| Yacklin Huang | Shop and Fauna/Flora/Funga pages |
+| Afif Mahmud | Interactive map library, site map page |
 
 ## Project Overview
 
