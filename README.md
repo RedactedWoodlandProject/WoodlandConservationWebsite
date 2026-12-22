@@ -16,7 +16,7 @@ Built for CSCI 3428 (Software Engineering) at Saint Mary's University. Areas are
 | Freddy Rideout | Navigation, Home, Ecosystem and Natural Burial pages |
 | Jaden Eisenhauer | About, Contact, Ecosystem, Gallery, Natural Burial, Fauna/Flora/Funga and shop pages, styling |
 | Mohammad Zaid Khan | Backend server, contact form, dark mode |
-| Olivia McNeill | Accessible design, Home page |
+| Olivia McNeill | Accessibility design across the entire site, Home page development |
 | Raish Raj Joshi | App structure, navigation, Home, About, Ecosystem and Natural Burial pages |
 | Samson Mate | Gallery and uploads, backend server, proximity audio, map details and compass, custom cursor |
 | Tania Terence | Navigation and footer, Home and About pages |
