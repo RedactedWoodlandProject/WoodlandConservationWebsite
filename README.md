@@ -4,7 +4,7 @@ A full-stack web application for promoting woodland conservation, biodiversity a
 
 ![Home page](docs/screenshots/home.jpg)
 
-## 👥 Team
+## Team
 
 Built for CSCI 3428 (Software Engineering) at Saint Mary's University. Areas are taken from the author notes in the source files.
 
@@ -16,14 +16,14 @@ Built for CSCI 3428 (Software Engineering) at Saint Mary's University. Areas are
 | Freddy Rideout | Navigation, Home, Ecosystem and Natural Burial pages |
 | Jaden Eisenhauer | About, Contact, Ecosystem, Gallery, Natural Burial, Fauna/Flora/Funga and shop pages, styling |
 | Mohammad Zaid Khan | Backend server, contact form, dark mode |
-| Olivia McNeill | Home page |
+| Olivia McNeill | Accessible design, Home page |
 | Raish Raj Joshi | App structure, navigation, Home, About, Ecosystem and Natural Burial pages |
 | Samson Mate | Gallery and uploads, backend server, proximity audio, map details and compass, custom cursor |
 | Tania Terence | Navigation and footer, Home and About pages |
 | Thomas Lama | Natural Burial page |
 | Yilin Huang | Shop and Fauna/Flora/Funga pages |
 
-## 🌿 Project Overview
+## Project Overview
 
 The Woodland Conservation Site is a React-based web application designed to:
 - Educate visitors about local flora, fauna, and funga
@@ -32,9 +32,9 @@ The Woodland Conservation Site is a React-based web application designed to:
 - Facilitate community engagement through contact forms and inquiries
 - Offer accessible features like text-to-speech for all users
 
-## ✨ Features
+## Features
 
-### 🖼️ Interactive Gallery
+### Interactive Gallery
 - **Image Upload System**: Visitors can upload nature photos (JPG, PNG, WebP)
 - **Manual Approval**: Uploads stay in an unapproved folder until an administrator moves them
 - **Public Gallery Display**: Verified images are displayed in a beautiful grid layout
@@ -42,12 +42,12 @@ The Woodland Conservation Site is a React-based web application designed to:
 
 ![Gallery page](docs/screenshots/gallery.jpg)
 
-### 🗺️ Interactive Site Map
+### Interactive Site Map
 - **Markers, Trails & Regions**: Driven by one config file (see the [map library docs](src/Components/MapsLib/README.md))
 - **Place Details**: Google Places data, with Street View as the fallback
 - **Location Features**: Optional user tracking and narration near points of interest
 
-### 🌳 Educational Pages
+### Educational Pages
 - **Home**: Hero section with text-to-speech functionality and conservation overview
 - **Ecosystem**: Information about local ecosystems and biodiversity
 - **Fauna/Flora/Funga**: Detailed information about local species
@@ -58,17 +58,17 @@ The Woodland Conservation Site is a React-based web application designed to:
 |---|---|
 | ![Ecosystem page](docs/screenshots/ecosystem.jpg) | ![Fauna, Flora and Funga page](docs/screenshots/species.jpg) |
 
-### 📧 Communication Features
+### Communication Features
 - **OTP Email Verification**: Contact form emails are verified with a one-time code sent through Nodemailer
 - **Contact Form Confirmation**: Automated email responses to inquiries
 - **Rate Limiting**: Uploads and email requests are limited per IP address
 
-### ♿ Accessibility
+### Accessibility
 - **Text-to-Speech**: Browser speech synthesis (Web Speech API) on content pages and map markers
 - **Responsive Design**: Mobile-first approach with Tailwind CSS
 - **Dark/Light Mode**: Theme switching for user preference
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - **React 19** with Vite for fast development and building
@@ -92,7 +92,7 @@ The Woodland Conservation Site is a React-based web application designed to:
 - **Concurrently** for running multiple processes
 - **Vite** for fast development server and building
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 WoodlandConservationWebsite/
@@ -131,7 +131,7 @@ WoodlandConservationWebsite/
 └── configuration files     # Vite, Tailwind, ESLint, etc.
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js 20.19+ or 22.12+ (npm is included)
@@ -173,7 +173,7 @@ WoodlandConservationWebsite/
    ```
    This starts the frontend at http://localhost:3080 and the backend at http://localhost:5555. Open the frontend URL.
 
-## 📝 Available Scripts
+## Available Scripts
 
 - `npm run dev` - Start development server (frontend + backend)
 - `npm run build` - Build for production
@@ -185,7 +185,7 @@ WoodlandConservationWebsite/
 
 To run the production build with its backend, run `npm run build`, then `node server.cjs`, and open http://localhost:5555.
 
-## 🔧 Configuration
+## Configuration
 
 ### Backend Server
 The Express server (`server.cjs`) provides:
@@ -202,7 +202,7 @@ The contact form (`src/pages/Contact.jsx`) still points at the course deployment
 - **ESLint**: Code quality rules in `eslint.config.js`
 - **PostCSS**: CSS processing with autoprefixer
 
-## 📸 Gallery Features
+## Gallery Features
 
 ### Uploading Images
 1. Navigate to the Gallery page
@@ -215,7 +215,7 @@ The contact form (`src/pages/Contact.jsx`) still points at the course deployment
 2. An administrator manually moves approved images to `/gallery/approved/`
 3. Approved images are publicly accessible via the gallery
 
-## 🧪 Testing
+## Testing
 
 ### Code Quality
 - ESLint configuration follows React best practices
@@ -239,7 +239,7 @@ The contact form (`src/pages/Contact.jsx`) still points at the course deployment
 - Vite: https://vitejs.dev/
 - Express.js: https://expressjs.com/
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - [ ] User authentication and profiles
 - [ ] Admin dashboard for image approval
