@@ -31,7 +31,7 @@ Took over the project from the original team and continued it.
 | Olivia McNeill | Accessibility design across the entire site, Home page development |
 | Jaden Eisenhauer | About, Contact, Ecosystem, Gallery, Natural Burial, Fauna/Flora/Funga and shop pages, styling |
 | Freddy Rideout | Navigation, Home, Ecosystem and Natural Burial pages |
-| Yacklin Huang | Shop and Fauna/Flora/Funga pages |
+| Yacklin/Yilin Huang | Shop and Fauna/Flora/Funga pages |
 | Afif Mahmud | Interactive map library, site map page |
 
 ## Project Overview
